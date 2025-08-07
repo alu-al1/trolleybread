@@ -1,0 +1,38 @@
+Modules list:
+-------------
+storage.o:
+    CODE              Offs=000000  Size=0001AA  Align=00001  Fill=0000
+    RODATA            Offs=000000  Size=000052  Align=00001  Fill=0000
+    BSS               Offs=000000  Size=0000D1  Align=00001  Fill=0000
+    ZEROPAGE          Offs=000000  Size=000004  Align=00001  Fill=0000
+    HEADER            Offs=000000  Size=000010  Align=00001  Fill=0000
+    VECTORS           Offs=000000  Size=000006  Align=00001  Fill=0000
+
+
+Segment list:
+-------------
+Name                   Start     End    Size  Align
+----------------------------------------------------
+HEADER                000000  00000F  000010  00001
+ZEROPAGE              000002  000005  000004  00001
+BSS                   006000  0060D0  0000D1  00001
+CODE                  008000  0081A9  0001AA  00001
+RODATA                0081AA  0081FB  000052  00001
+VECTORS               00FFFA  00FFFF  000006  00001
+
+
+Exports list by name:
+---------------------
+__STACKSIZE__             000300 REA    
+
+
+Exports list by value:
+----------------------
+__STACKSIZE__             000300 REA    
+
+
+Imports list:
+-------------
+__STACKSIZE__ ([linker generated]):
+    [linker generated]        nes.cfg:27
+
